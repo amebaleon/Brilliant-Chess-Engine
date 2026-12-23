@@ -4,7 +4,7 @@ A UCI chess engine for Windows x64 by **amebaleon**. The executable includes the
 
 ## Installation
 
-1. Open [Releases](https://github.com/amebaleon/Brilliant-Chess-Engine/releases) and look for `Brilliant-1.1-Windows-x64-AVX2.zip` under **Assets**. GitHub's automatic source archives contain only the repository documents.
+1. [Download Brilliant-1.1-Windows-x64-AVX2.zip](https://github.com/amebaleon/Brilliant-Chess-Engine/raw/refs/heads/release-1.1/Brilliant-1.1-Windows-x64-AVX2.zip) or read the [v1.1 release notes](https://github.com/amebaleon/Brilliant-Chess-Engine/releases/tag/v1.1). GitHub's automatic source archives contain only the repository documents.
 2. Extract the ZIP. Keep the license, notices and data attribution files with the executable.
 3. In your chess GUI, add a UCI engine and select `Brilliant-1.1.exe`.
 4. Set **Threads** and **Hash** in the GUI. For a reproducible starting configuration, use one thread, 64 MiB of hash and Ponder off.
